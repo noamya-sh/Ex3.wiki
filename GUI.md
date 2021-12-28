@@ -9,3 +9,4 @@ python Ex3.py <json file path><br>
 
 Alternatively, create a GraphAlgo object, use the load_from_json function and then the plot_graph command. You can also load another graph and save it.
 ***
+![צילום מסך 2021-12-21 094604](https://user-images.githubusercontent.com/77248387/147590521-8d0bf4d3-88a3-464a-a8c1-1f5bc815affa.png)
